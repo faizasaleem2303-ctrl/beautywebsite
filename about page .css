@@ -1,0 +1,37 @@
+*{  box-sizing:border-box;
+    font-family:Verdana, Tahoma, Geneva,  sana-serif;
+
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-image:url(javeria.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.about-card{
+    background-color:rgb(13, 12, 12);
+    color: aliceblue;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(44, 44, 44, 0.2);
+    width: 100%;
+    max-width: 600px;
+    text-align: left;
+    transition:transform 0.3s ease;
+}
+.about-card h2{
+    margin-bottom: 20px;
+    color:#eb90d3 ;
+    text-align: center;
+    padding-left:20px ;
+    margin-left: 0%;
+}
+.about-section{
+    border-left: 4px solid#1cc7b6;
+    padding-left: 16px;
+}
